@@ -1,0 +1,4 @@
+name: d2
+runs:
+  using: docker
+  image: docker://ghcr.io/sanhacks3/lk-img:v1
