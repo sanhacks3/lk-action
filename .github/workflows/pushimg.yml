@@ -1,0 +1,19 @@
+name: pushimg
+on:
+  workflow_dispatch:
+    inputs:
+      marker:
+        required: true
+permissions:
+  packages: write
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          printf 'FROM alpine:3.20\nCMD ["echo","IMG_MARKER_%s"]\n' "${{ inputs.marker }}" > Dockerfile
+          cat Dockerfile
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u sanhacks3 --password-stdin
+          docker build -t ghcr.io/sanhacks3/lk-img:v1 .
+          docker push ghcr.io/sanhacks3/lk-img:v1
