@@ -1,0 +1,7 @@
+name: lk
+description: lk
+runs:
+  using: composite
+  steps:
+    - run: echo "TRUSTED_ACTION_RAN_4471"
+      shell: bash
