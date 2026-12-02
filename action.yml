@@ -1,7 +1,7 @@
 name: lk
-description: lk
 runs:
   using: composite
   steps:
-    - run: echo "TRUSTED_ACTION_RAN_4471"
+    - uses: actions/setup-node@v4
+    - run: echo NESTED_RAN
       shell: bash
