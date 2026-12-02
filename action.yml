@@ -3,5 +3,5 @@ description: lk
 runs:
   using: composite
   steps:
-    - run: echo "TRUSTED_ACTION_RAN_4471"
+    - run: echo "IMPOSTER_ACTION_RAN_9902"
       shell: bash
