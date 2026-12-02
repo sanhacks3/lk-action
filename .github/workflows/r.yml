@@ -1,0 +1,8 @@
+name: r
+on: workflow_call
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+      - run: echo REUSABLE_RAN
